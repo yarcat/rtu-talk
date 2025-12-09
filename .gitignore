@@ -1,0 +1,6 @@
+glove.6B.*
+text.txt
+
+.venv
+
+lightning_logs/
